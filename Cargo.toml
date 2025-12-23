@@ -1,0 +1,48 @@
+[package]
+name = "apiw-sys"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+windows-subsystem = [
+    "windows-sys/Win32_UI_WindowsAndMessaging",
+    "windows-sys/Win32_UI_Input_KeyboardAndMouse",
+    "windows-sys/Win32_UI_Controls",
+    "windows-sys/Win32_System_DataExchange",
+    "windows-sys/Win32_Graphics_Gdi",
+]
+graphics-subsystem = [
+    "windows-sys/Win32_Graphics_Gdi",
+    "windows-sys/Win32_UI_WindowsAndMessaging",
+    "windows-sys/Win32_Storage_Xps",
+    "windows-sys/Win32_Graphics_Printing",
+]
+system-services = [
+    "windows-sys/Win32_System_SystemInformation",
+    "windows-sys/Win32_UI_WindowsAndMessaging",
+    "windows-sys/Win32_UI_Input_KeyboardAndMouse",
+    "windows-sys/Win32_System_LibraryLoader",
+    "windows-sys/Win32_System_Memory",
+    "windows-sys/Win32_System_WindowsProgramming",
+    "windows-sys/Win32_UI_Shell",
+    "windows-sys/Win32_System_Threading",
+    "windows-sys/Win32_System_Shutdown",
+    "windows-sys/Win32_Devices_Communication",
+    "windows-sys/Win32_System_Registry",
+]
+application-support-functions = [
+    "windows-sys/Win32_UI_Shell",
+    "windows-sys/Win32_UI_WindowsAndMessaging",
+    "windows-sys/Win32_System_WindowsProgramming",
+    "windows-sys/Win32_UI_Controls",
+    "windows-sys/Win32_Globalization",
+    "windows-sys/Win32_UI_Input_KeyboardAndMouse",
+    "windows-sys/Win32_Graphics_Gdi",
+    "windows-sys/Win32_System_Diagnostics_Debug",
+    "windows-sys/Win32_Storage_FileSystem",
+    "windows-sys/Win32_UI_Controls_Dialogs"
+]
+
+[dependencies]
+windows-sys = { version = "0.61" }
